@@ -1,0 +1,24 @@
+# Machine-local settings, credentials and runtime artifacts
+.platformax-ssh-renew/
+local/
+state/
+dev/
+.env
+.env.*
+*.bin
+*.tmp
+*.key
+*.pem
+*.log
+*.log.*
+ssh_config
+known_hosts
+status.json
+config.json
+enabled
+*.zip
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
+node_modules/

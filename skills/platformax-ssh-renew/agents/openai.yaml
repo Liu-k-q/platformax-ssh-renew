@@ -1,0 +1,4 @@
+interface:
+  display_name: "PlatforMAX SSH 续接"
+  short_description: "检查 GPU 交互作业到期时间，单卡续接并更新 SSH 端口"
+  default_prompt: "请用 $platformax-ssh-renew 只读检查我的作业、到期时间和 SSH 入口，先不要申请或释放资源。"
